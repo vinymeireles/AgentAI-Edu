@@ -1,4 +1,4 @@
-# 📚 AgentAI Edu — Sistema de Agentes Inteligentes para Estudos
+# 📚 AgentAI Edu — Sistema de Agentes Inteligentes para Estudos (Version DEMO)
 
 **AgentAI Edu é uma plataforma baseada em Inteligência Artificial Multiagente (CrewAI), desenvolvida para guiar estudantes no aprendizado de temas complexos, gerando explicações claras, quizzes de revisão e planos de estudo totalmente personalizados.
 
@@ -74,4 +74,4 @@ Esses agentes operam de forma **sequencial e colaborativa**, garantindo coerênc
 ---
 
 📍 **Autor:** [Paulo Vinicius Meireles]  
-🔗 Solução comercial disponível em:https://www.vimeup.com
+🔗 Solução comercial disponível em: https://www.vimeup.com
